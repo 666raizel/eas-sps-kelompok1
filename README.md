@@ -50,7 +50,7 @@ Seluruh angka di bawah ini diambil langsung dari 5 berkas keluaran JSON aktual d
 ## Struktur Direktori
 
 ```text
-eas-sps/
+eas-sps-kelompok1/
 ├── eas_data.py                # Pembaca 3 dataset UCI, interpolasi grid seragam, cache 1 Hz
 ├── eas_physics.py             # chamber_response (ZOH), MOXArray (equilibrium/simulate/residual), EMA
 ├── eas_pinn.py                # CLI utama: --part 2 (P1), --part 3 (P2), --part 4 (P3), --part 5 (UCI 270)
@@ -102,11 +102,15 @@ Berkas data mentah (~1,28 GB), arsip `.zip`/`.gz`, dan `data/cache/` dikecualika
 2. **UCI 308** ([DOI: 10.24432/C5BG7G](https://doi.org/10.24432/C5BG7G)): ekstrak `rawdata.csv.gz` dan `features.csv` ke `data/uci308/`.
 3. **UCI 270** ([DOI: 10.24432/C5MK6M](https://doi.org/10.24432/C5MK6M)): ekstrak `batch1.dat` s.d. `batch10.dat` ke `data/uci270/`.
 
+*(Secara default kode membaca direktori `./data`; lokasi kustom dapat diatur melalui variabel lingkungan `EAS_DATA`.)*
+
 ### 2. Setup Lingkungan (Windows PowerShell)
 
 Prasyarat: Python >= 3.10 (disarankan 3.11), PyTorch >= 2.2 (CPU cukup), GNUplot >= 5.4, dan distribusi LaTeX (`pdflatex` + `bibtex`, mis. TinyTeX / MiKTeX / TeX Live).
 
 ```powershell
+git clone https://github.com/666raizel/eas-sps-kelompok1.git
+Set-Location eas-sps-kelompok1
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
