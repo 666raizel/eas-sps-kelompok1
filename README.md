@@ -6,7 +6,7 @@
 ![GNUplot](https://img.shields.io/badge/Plots-GNUplot_Vector_PDF-013880?style=flat-square)
 ![LaTeX](https://img.shields.io/badge/Report-LaTeX_(21_Pages)-008080?style=flat-square&logo=latex&logoColor=white)
 
-Proyek Evaluasi Akhir Semester (EAS) mata kuliah **Sistem Pengolahan Sinyal**, Program Studi Teknologi Rekayasa Instrumentasi, Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS), Surabaya (2026).
+Proyek Evaluasi Akhir Semester (EAS) mata kuliah **Sistem Pengolahan Sinyal** Kelas C, Program Studi Teknologi Rekayasa Instrumentasi, Departemen Teknik Instrumentasi, Fakultas Vokasi, Institut Teknologi Sepuluh Nopember (ITS), Surabaya (2026).
 
 Repositori ini mengintegrasikan implementasi mandiri algoritma pengolahan sinyal digital (Materi 1-3) di [`src/dsp_core.py`](src/dsp_core.py) dengan pemodelan **Physics-Informed Neural Network (PINN)** berbasis PyTorch pada tiga dataset publik larik sensor gas oksida logam semikonduktor (MOX) dari UCI Machine Learning Repository, lengkap dengan 12 figur vektor GNUplot, laporan LaTeX, slide presentasi 16:9, serta aplikasi Desktop GUI interaktif.
 
