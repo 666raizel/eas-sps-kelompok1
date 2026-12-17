@@ -1,0 +1,51 @@
+# Python virtual environments & bytecode caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Raw UCI datasets, archives, and binary caches (DO NOT push to GitHub)
+data/uci*/
+data/cache/
+*.zip
+*.tar.gz
+*.gz
+*.npz
+*.npy
+*.pt
+*.pth
+
+# Assignment PDF & internal audit/preview artifacts
+EAS_SPS_Ganjil_2026-2027_PINN.pdf
+anti-slop/
+gui/preview/
+
+# LaTeX build auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# Microsoft Office temporary lock files
+~$*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
